@@ -1,0 +1,5 @@
+study,label,proteins_identified,method,source
+1,"Zheng et al., 2006",91,"LC-MS/MS, unfractionated","Zheng et al. 2006, Biotechnol Prog 22:1294-1300"
+2,"Tu et al., 2018",143,"Ion-current LC-MS/MS","Tu et al. 2018, J Proteome Res 17:2963-2977"
+3,"Wijerathna-Yapa & Sokolenko 2026 (per grade)",1042,"DIA-MS proteomics","Wijerathna-Yapa & Sokolenko 2026, J Proteome Res 25:2772-2788"
+4,"Wijerathna-Yapa & Sokolenko 2026 (conserved core)",979,"DIA-MS proteomics, core shared across grades","Wijerathna-Yapa & Sokolenko 2026, J Proteome Res 25:2772-2788"
